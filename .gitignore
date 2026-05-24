@@ -1,0 +1,12 @@
+# Session history (private)
+sessions/
+
+# OpenClaw internal
+.openclaw/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
